@@ -1,0 +1,6 @@
+name: DailyBonus
+version: '1.0'
+main: me.namioll.dailyBonus.DailyBonus
+api-version: '1.21'
+author: _Lolliman_
+description: "Плагин на ежедневне бонусы!"

@@ -1,0 +1,10 @@
+items:
+  DIAMOND:
+    amount: 8
+    chanse: 30
+  EMERALD:
+    amount: 6
+    chanse: 20
+  STONE:
+    amount: 64
+    chanse: 50
